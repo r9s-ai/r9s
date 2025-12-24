@@ -1,0 +1,46 @@
+name: Feature request
+description: Suggest a feature, improvement, or documentation update
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! A helpful structure is: **context → goal → proposal → trade-offs**.
+        
+        If this request is SDK-specific, please open it in the corresponding SDK repository (e.g. https://github.com/r9s-ai/r9s-python).
+  - type: textarea
+    id: background
+    attributes:
+      label: Context
+      description: How are you using R9S today? What problem are you trying to solve?
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal & expected impact
+      description: What outcome do you want? Any impact on cost/latency/compliance/UX?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution (optional)
+      description: If you have a concrete proposal, API shape, or example, share it
+    validations:
+      required: false
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives / workarounds (optional)
+      description: How do you work around this today? Any comparisons to alternatives?
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: Additional info (optional)
+      description: Screenshots, links, related discussions (redact sensitive info)
+    validations:
+      required: false

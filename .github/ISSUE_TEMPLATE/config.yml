@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Website
+    url: https://r9s.ai
+    about: Get an API key and see the latest updates
+  - name: Python SDK repository
+    url: https://github.com/r9s-ai/r9s-python
+    about: SDK bugs/questions should be filed in the SDK repo
+  - name: Docs (if available)
+    url: https://r9s.ai
+    about: Visit the documentation portal from the website (if launched)

@@ -1,0 +1,103 @@
+name: Bug report
+description: Something is broken, unexpected, or incompatible
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please include reproducible details. **Do not paste secrets** (API keys, cookies, tokens).
+        
+        If your issue is about an SDK, please report it in the corresponding SDK repository instead (e.g. https://github.com/r9s-ai/r9s-python).
+  - type: input
+    id: endpoint
+    attributes:
+      label: Request endpoint
+      description: e.g. https://api.routetokens.com/v1/chat/completions
+      placeholder: https://api.routetokens.com/v1/...
+    validations:
+      required: true
+  - type: input
+    id: request_id
+    attributes:
+      label: Request ID (if any)
+      description: If you have a request_id from headers/logs, share it for faster debugging
+      placeholder: req_...
+    validations:
+      required: false
+  - type: input
+    id: model
+    attributes:
+      label: Model / route (model)
+      placeholder: gpt-5.1 / claude-... / qwen-... / deepseek-...
+    validations:
+      required: false
+  - type: dropdown
+    id: client
+    attributes:
+      label: Client you are using
+      options:
+        - curl
+        - OpenAI SDK (JS/TS)
+        - OpenAI SDK (Python)
+        - Custom HTTP client
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened
+      description: What happened and what is the impact?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Provide a minimal reproducible request (redacted)
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result
+    validations:
+      required: false
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual result / error output
+      description: Paste errors, HTTP status codes, and response body (redacted)
+      render: shell
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs (optional)
+      description: Client logs and response headers (redacted)
+      render: shell
+    validations:
+      required: false
+  - type: input
+    id: region
+    attributes:
+      label: Approx. network region (optional)
+      description: e.g. CN/SG/US/EU, helps with edge/network debugging
+      placeholder: US
+    validations:
+      required: false
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Before you submit
+      options:
+        - label: I confirm I did not include any secrets/sensitive information
+          required: true
+        - label: I provided reproducible steps or a minimal request example (redacted)
+          required: true

@@ -1,0 +1,40 @@
+name: Question / support
+description: Not sure if it's a bug, or you need help using/troubleshooting
+title: "[Question] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please describe your goal and what you're stuck on. **Do not paste secrets**.
+        
+        If your question is SDK-specific, please use the corresponding SDK repository (e.g. https://github.com/r9s-ai/r9s-python).
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: What are you trying to do, and where are you stuck?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Relevant context (optional)
+      description: Endpoint, model, request example (redacted), error output, etc.
+      render: shell
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area (optional)
+      options:
+        - Integration & auth (API key / headers)
+        - OpenAI compatibility (SDK/params)
+        - Routing / model selection
+        - Caching / performance / latency
+        - Cost / quotas / usage
+        - Compliance / audit / RBAC
+        - Other
+    validations:
+      required: false
